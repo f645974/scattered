@@ -1,0 +1,59 @@
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    }
+    
+    body {
+    background: white;
+    color: black;
+    padding: 80px 16px;
+    overflow-x: hidden;
+    }
+    
+    ol, ul, dl {
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    justify-content: space-evenly;
+    align-items: center;
+    }
+    
+    ul {
+    margin-top: -40px;
+    }
+    
+    dl {
+    margin-top: -20px;
+    }
+    
+    li, dt, dd {
+    list-style: none;
+    font-size: 16px;
+    white-space: nowrap;
+    position: relative;
+    margin: -6px -14px;
+    }
+
+    li:nth-child(2n) { transform: rotate(-12deg); }
+    li:nth-child(3n) { transform: rotate(28deg); }
+    li:nth-child(5n) { transform: rotate(-45deg); }
+    li:nth-child(7n) { transform: rotate(90deg); }
+    li:nth-child(11n) { transform: rotate(170deg); }
+    li:nth-child(13n) { transform: rotate(-80deg); }
+
+    li:nth-child(4n) { font-size: 26px; }
+    li:nth-child(6n) { font-size: 11px; }
+    li:nth-child(9n) { font-size: 40px; }
+    li:nth-child(17n) { font-size: 64px; }
+    
+
+    li:nth-child(3n+1) { top: 18px; }
+    li:nth-child(4n+2) { top: -22px; left: 20px; }
+    li:nth-child(5n+3) { left: -30px; }
+    li:nth-child(8n+5) { top: 34px; }
+
+    dt { font-size: 52px; transform: rotate(-8deg); }
+    dd { font-size: 20px; }
+    dd:nth-of-type(1) { transform: rotate(60deg); top: -30px; }
+    dd:nth-of-type(2) { transform: rotate(-150deg); top: 20px; }
